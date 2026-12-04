@@ -1,0 +1,12 @@
+name: greet
+
+on:
+  pull_request:
+
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Say hello
+        run: echo "Thanks for the PR titled ${{ github.event.pull_request.title }}"

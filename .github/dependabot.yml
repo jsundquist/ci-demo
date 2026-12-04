@@ -10,5 +10,13 @@ updates:
       github-actions:
         patterns: ["*"]
         update-types: [minor, patch]
-# Add an entry (with the same cooldown) for every other ecosystem in this repo.
-# The dependabot-coverage workflow fails when a manifest has no matching entry.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      npm-minor-patch:
+        patterns: ["*"]
+        update-types: [minor, patch]

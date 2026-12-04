@@ -1,0 +1,14 @@
+{
+  "name": "ci-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tiny app used to demo the supply-chain golden path",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "ms": "^2.1.3"
+  }
+}

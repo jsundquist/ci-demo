@@ -1,4 +1,4 @@
 module.exports = {
-  // pretend this is a real credential
-  internalApiKey: "9f8e7d6c5b4a39281706f5e4d3c2b1a09f8e7d6c5b4a3928",
+  api_key: "kQ8vXz3LmN7pRt2WcY6hJd9BfGs4UaE1",
+  secret_token: "a3f9c2e81b7d4056a9e3c1f8b2d70645",
 };

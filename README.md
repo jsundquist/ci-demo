@@ -25,4 +25,6 @@ git tag v0.1.0 && git push origin v0.1.0   # builds, attests and publishes an im
 gh release verify v0.1.0 -R jsundquist/ci-demo
 ```
 
+See [docs/ci-checks.md](docs/ci-checks.md) for what each check looks for and why.
+
 Each open pull request tagged `demo` trips exactly one control. None of them can merge.
